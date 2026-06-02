@@ -1,0 +1,8 @@
+## 🌟 Featured AI Project
+
+### 🤖 [AI-Powered DevSecOps Pull Request Auditor](https://github.com/7ashokn/ai-devsecops-auditor)
+> An automated AI-driven security code-reviewer built as a custom Docker-based GitHub Action. 
+
+* 🧠 **How it works:** Leverages Large Language Models to automatically intercept Pull Requests, analyze the code diff, and audit it for cloud infrastructure flaws or leaked secrets.
+* 🛠️ **Tech Stack:** Python, Docker, OpenAI API, GitHub Actions API.
+* 🔐 **DevSecOps Value:** Shortens the feedback loop by preventing insecure AWS resource definitions (Terraform) or hardcoded secrets from reaching production.
