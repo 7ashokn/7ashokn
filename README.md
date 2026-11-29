@@ -1,9 +1,9 @@
 # Hi there! 👋 
 ## 👨‍💻 About Me
 
-**DevOps Engineer** based in [Your Location] — passionate about automating everything and building secure, scalable cloud infrastructure.
+**DevOps Engineer** based in [HYDERABAD] — passionate about automating everything and building secure, scalable cloud infrastructure.
 
-* 🔭 Currently working as a **Cloud Security & Infrastructure Engineer** at [Your Company]
+* 🔭 Currently working as a **Cloud Security & Infrastructure Engineer** at [ACT FIBERNET]
 * 🌱 Actively preparing for **AWS Certified Security Specialty (SCS-C02)**
 * ☁️ AWS Certified Solutions Architect – Associate
 * 📸 Passionate **Content Creator** sharing tech insights across YouTube, Medium, and Instagram!
