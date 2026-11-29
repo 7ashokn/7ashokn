@@ -1,34 +1,25 @@
-# Hi there! 👋 
-## 👨‍💻 About Me
+### Hi there, I'm Ashokkumar Nellore 👋
 
-**DevOps Engineer** based in [HYDERABAD] — passionate about automating everything and building secure, scalable cloud infrastructure.
-
-* 🔭 Currently working as a **Cloud Security & Infrastructure Engineer** at [ACT FIBERNET]
-* 🌱 Actively preparing for **AWS Certified Security Specialty (SCS-C02)**
-* ☁️ AWS Certified Solutions Architect – Associate
-* 📸 Passionate **Content Creator** sharing tech insights across YouTube, Medium, and Instagram!
-* 🎯 Focused on: Zero Trust, DevSecOps, CI/CD, and cloud automation
-* 💡 I explore business and technology — always thinking about what's next
-* ⚡ Fun fact: I automate problems before I even finish my morning coffee
+**Platform & Systems Operations Engineer | Cloud & DevOps Enthusiast**  
+📍 Based in **Hyderabad / Nellore, India**  
+☁️ **AWS Certified Solutions Architect – Associate**
 
 ---
 
-## 🛠️ Tech Stack
-
-### ☁️ Cloud & DevOps
-`AWS` `Linux` `Docker` `Kubernetes` `Terraform` `Jenkins`
-
-### 🔐 Security & Monitoring
-`AWS GuardDuty` `AWS WAF` `AWS KMS` `Security Hub` `Grafana`
-
-### 💻 Languages & Tools
-`Python` `Bash` `Git` `GitHub Actions` `Nginx`
+### 🚀 About Me
+- 🛠️ Experienced in **Platform Stability, Release Management, Incident/RCA handling, and Data Governance**.
+- ☁️ Skilled in cloud infrastructure and automation using **AWS, Linux, Bash, Python, Terraform, Docker, and Git/GitHub**.
+- 🎯 Focused on building reliable automation runbooks, zero-downtime deployment workflows, and scalable cloud solutions.
 
 ---
 
-## 🌐 Connect & Follow My Content
-[LinkedIn](https://linkedin.com/in/yourusername) | [YouTube](https://youtube.com/yourchannel) | [Medium](https://medium.com/@yourusername) | [Instagram](https://instagram.com/yourusername)
+### 🧰 Tech Stack & Tools
+- **Cloud & Infrastructure:** AWS (EC2, S3, VPC, IAM, Lambda, CloudWatch), Terraform
+- **DevOps & CI/CD:** Git, GitHub Actions, Docker, Kubernetes, Linux/Bash
+- **Automation & Scripting:** Python, PowerShell, SQL
+- **Operations:** Release Management, Standard Operating Procedures (SOPs), Root Cause Analysis (RCA)
 
 ---
 
-## 📊 GitHub Stats
+### 📫 Connect With Me
+- 📧 Email: **7ashokn@gmail.com**
